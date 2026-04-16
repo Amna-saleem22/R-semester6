@@ -1,0 +1,410 @@
+Large Data Management (MongoDB) - A621  MCQS
+ 
+
+
+
+1  MongoDB is schema free because ____________. 
+
+
+It allows to embed documents. 
+The keys used in documents are not predefined or fixed. 
+It uses JSON. 
+Massive data migrations are necessary. 
+ 
+ 
+ 1  
+Large Data Management (MongoDB) - A621 
+ 
+2  The correct sequence of steps that a replica set follows is: 
+
+1. The primary node receives the write operations from clients.
+2. The secondaries replicate the oplog of the primary and apply all the operations to their data sets.
+3. The primary mongod receives all write operations and the secondary mongod replicates the operations from the primary.
+4. The primary logs any changes or updates to its data sets in its oplog.
+5. When the primary becomes unavailable, the replica set nominates a secondary as the primary.
+4, 2, 1, 5, 3 
+3, 1, 4, 2, 5 
+2, 4, 1, 3, 5 
+5, 3, 2, 1, 4 
+ 
+ 
+ 2  
+Large Data Management (MongoDB) - A621 
+ 
+3  Match the Read Preference Modes with Description 
+
+
+
+
+Sl No.  Left Column  Sl No.  Right Column  Correct Answer for column A  
+A1  Primary  B1  Operations read from a secondary.  B1 B2 B3 B4 B5 
+ 
+A2  Secondary  B2  Default read preference mode.  B1 B2 B3 B4 B5 
+ 
+A3  PrimaryPreferred  B3  Operations read from a member with the least network latency.  B1 B2 B3 B4 B5 
+ 
+A4  SecondaryPreferred  B4  All operations read from secondary members of the replica set.  B1 B2 B3 B4 B5 
+ 
+A5  Nearest  B5  Operations read from the primary member.  B1 B2 B3 B4 B5 
+ 
+
+  
+ 
+ 2  
+Large Data Management (MongoDB) - A621 
+ 
+4  Correct the sequence of steps to manage load on a MongoDB server: 
+
+1. Start MongoDB with replica set.
+2. Check the status.
+3. Check for its replication on secondary node.
+4. Initiate replica set.
+5. Add a node to replica set.
+6. Perform a query on primary node.
+7. Remove a node from replica set.
+1, 2, 3, 4, 5, 6, 7 
+4, 3, 2, 5, 7, 6, 1 
+1, 4, 5, 2, 6, 3, 7 
+3, 5, 7, 6, 2, 1, 4 
+ 
+ 
+ 2  
+Large Data Management (MongoDB) - A621 
+ 
+5  Which of the following BEST defines the collection name where the operation is performed? 
+
+
+Timestamp 
+Namespace 
+Op Key 
+O Key 
+ 
+ 
+ 1.5  
+Large Data Management (MongoDB) - A621 
+ 
+6  Which of the following strategies should be used to route read operations to specific computers? 
+
+
+Distribute Members Geographically 
+Use Replica Set Tag Sets 
+Add Capacity Ahead of Demand 
+Use Journaling 
+ 
+ 
+ 1.5  
+Large Data Management (MongoDB) - A621 
+ 
+7  _____ is the process of distributing data across multiple servers for storage. 
+
+
+Sharding 
+Journaling 
+Replicating 
+Querying 
+ 
+ 
+ 1.5  
+Large Data Management (MongoDB) - A621 
+ 
+8  Which of the following components must a production cluster have? 
+
+1. Config servers 
+2. Shards 
+3. Query routers   
+4. Application driver   
+
+1, 3, and 4 
+1, 2, 3, and 4 
+1, 2, and 3 
+2, 3, and 4 
+ 
+ 
+ 1.5  
+Large Data Management (MongoDB) - A621 
+ 
+9  Which of these is the most important characteristic of NoSQL? 
+
+
+It is built for new generation Web applications. 
+It does not run on clusters. 
+It is free to use. 
+It is a database. 
+ 
+ 
+ 1  
+Large Data Management (MongoDB) - A621 
+ 
+10  NoSQL was introduced by _______. 
+
+
+Donald D. Chamberlin 
+David Axmark 
+Carl Strozzi 
+Edgar Frank Codd 
+ 
+ 
+ 1  
+Large Data Management (MongoDB) - A621 
+ 
+11  Tokyo Cabinet is an example of ____________. 
+
+
+Document-Based database 
+Key Value database 
+Column-Based database 
+Graph-Based database 
+ 
+ 
+ 1  
+Large Data Management (MongoDB) - A621 
+ 
+12  Data loss may occur in _________ when implementing caching of user performances. 
+
+
+Cassandra 
+Riak 
+InfoGrid 
+Memcached 
+ 
+ 
+ 1  
+Large Data Management (MongoDB) - A621 
+ 
+13  MongoDB replaces the concept of rows of traditional relational data models with _______. 
+
+
+Columns 
+Tables 
+Files 
+Documents 
+ 
+ 
+ 1  
+Large Data Management (MongoDB) - A621 
+ 
+14  Which of the following is NOT part of the C family of languages? 
+
+
+Java 
+Basic 
+Perl 
+Python 
+ 
+ 
+  
+Large Data Management (MongoDB) - A621 
+ 
+15  Which of the following is a collection of name/value pairs? 
+
+
+BSON 
+MongoDB 
+JSON 
+RDBMS 
+ 
+ 
+
+
+
+
+
+Material UI-A913  MCQS
+
+
+
+
+
+ 1  
+ 
+ What is a design token? 
+
+
+A design token is a piece of data that UI/UX designers create so that they can use it to store the values of a style that is in their style library" 
+A programming language used for Web development 
+A file format for storing design assets 
+A unit of measurement used for spacing and sizing in design systems 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+2  Which of the following is true about Figma? 
+
+
+Figma is a programming language for UI design 
+Figma is used for creating 3D models and animations 
+Figma helps UI teams to build components together 
+Figma is only available for Windows operating system 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+3  Which of the following is required to create a Figma account? 
+
+
+Phone number and username 
+Email address and password 
+Credit card information 
+Social media account credentials 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+4  What are the benefits of using design token? 
+
+
+The design team and the engineering team get to work with a type of data that can work in design and can work in code 
+It makes the process of updates and maintenance between the engineering team and the design team easy 
+With design token, one can keep the design in code and keep the code in designs 
+All of these 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+5  Material design tokens are created to store the value of ____________ in style library. 
+
+
+design 
+reference 
+system 
+styles 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+6  What is Breadcrumb in UI design? 
+
+
+A visual representation of a hierarchical navigation path 
+A type of input control for selecting multiple options 
+A form of progress indicator in multi-step processes 
+A design element for displaying alerts or notifications 
+ 
+ 
+ 1.5  
+Material UI-A913 
+ 
+7  What is pagination in context of UI? 
+
+
+The process of organizing content into sections or categories. 
+The technique of loading content dynamically as the user scrolls. 
+The method of breaking long content into multiple pages or screens. 
+The practice of designing visually appealing page layouts. 
+ 
+ 
+ 1.5  
+Material UI-A913 
+ 
+8  What is the purpose of UI Design language? 
+
+
+To establish a consistent visual style across different platforms and devices. 
+To optimize Website performance and loading speed. 
+To provide guidelines for coding and programming UI elements. 
+To automate the design process and generate UI layouts. 
+ 
+ 
+ 1.5  
+Material UI-A913 
+ 
+9  The design token name that starts with md.sys is a _______. 
+
+
+reference token 
+system token 
+material token 
+design token 
+ 
+ 
+ 1.5  
+Material UI-A913 
+ 
+10  You are designing a file upload feature for a cloud storage application. Users should be able to see the progress of their file upload. Which UI component would be most suitable to visually display the upload progress in this scenario? 
+
+
+Progress bars 
+Radio buttons 
+Drop-down menu 
+Slider 
+ 
+ 
+ 2  
+Material UI-A913 
+ 
+11  You are designing a Frequently Asked Questions (FAQ) page for a Website. Users should be able to expand and collapse individual question-answer pairs to easily navigate through the content. Which UI component would be most suitable to implement the question-answer pairs on the FAQ page? 
+
+
+Tabs 
+Accordians 
+Sliders 
+Carousels 
+ 
+ 
+ 2  
+Material UI-A913 
+ 
+12  You are designing a product showcase section for an e-commerce Website. You want to display multiple product images in a visually appealing and interactive way, allowing users to navigate through them. Which UI component would be most suitable to showcase multiple product images with interactive navigation? 
+
+
+Drop-down menu 
+Checkboxes 
+Progress bar 
+Carousels 
+ 
+ 
+ 2  
+Material UI-A913 
+ 
+13  ____________ is a component that shows/hides a vertical list of items and content based on user action. 
+
+
+Tags 
+Notification 
+Modal Window 
+Accordian 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+14  What is Material Design used for? 
+
+
+Building mobile applications 
+To design user friendly products 
+Designing hardware devices 
+Developing server-side applications 
+ 
+ 
+ 1  
+Material UI-A913 
+ 
+15  What is Material Design? 
+
+
+A design language designed by Google 
+A programming language for Web development 
+A database management tool 
+A project management tool 
+ 
+ 
+ 1  
+ 
+  Previous  Next  
+ 
+  
+ 
+  
+
+ 
+  
+ 
+  
+  
+  
